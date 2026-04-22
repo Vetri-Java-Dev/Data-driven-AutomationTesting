@@ -1,0 +1,93 @@
+[DEBUG] 2026-04-22 11:39:31 376 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 11:39:31 383 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 11:39:31 386 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet2.xml.rels
+[DEBUG] 2026-04-22 11:39:31 388 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 11:39:37 325 [TestNG-PoolService-1] TutorialNinjaLogin - Invalid Login Test Succesfull
+[DEBUG] 2026-04-22 11:39:37 548 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 11:39:37 550 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 11:39:37 553 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet2.xml.rels
+[DEBUG] 2026-04-22 11:39:37 554 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 11:39:41 626 [TestNG-PoolService-1] TutorialNinjaLogin - Invalid Search Test Succesfull
+[INFO ] 2026-04-22 11:39:42 255 [TestNG-PoolService-2] TutorialNinjaLogin - Invalid Search Test Succesfull
+[INFO ] 2026-04-22 11:39:42 817 [TestNG-PoolService-3] TutorialNinjaLogin - Invalid Search Test Succesfull
+[DEBUG] 2026-04-22 11:39:43 000 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 11:39:43 002 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 11:39:43 003 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet2.xml.rels
+[DEBUG] 2026-04-22 11:39:43 005 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 11:39:48 761 [TestNG-PoolService-1] TutorialNinjaLogin - Valid Login Test Succesfull
+[DEBUG] 2026-04-22 11:39:48 952 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 11:39:48 953 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 11:39:48 955 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet2.xml.rels
+[DEBUG] 2026-04-22 11:39:48 957 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 11:39:53 426 [TestNG-PoolService-3] TutorialNinjaLogin - Valid Search Test Succesfull
+[INFO ] 2026-04-22 11:39:53 886 [TestNG-PoolService-2] TutorialNinjaLogin - Valid Search Test Succesfull
+[INFO ] 2026-04-22 11:39:54 311 [TestNG-PoolService-1] TutorialNinjaLogin - Valid Search Test Succesfull
+[INFO ] 2026-04-22 11:42:09 914 [TestNG-PoolService-1] TutorialNinjaLogin - Invalid Login Test Succesfull
+[INFO ] 2026-04-22 11:42:14 302 [TestNG-PoolService-1] TutorialNinjaLogin - Invalid Search Test Succesfull
+[INFO ] 2026-04-22 11:42:14 847 [TestNG-PoolService-2] TutorialNinjaLogin - Invalid Search Test Succesfull
+[INFO ] 2026-04-22 11:42:15 388 [TestNG-PoolService-3] TutorialNinjaLogin - Invalid Search Test Succesfull
+[INFO ] 2026-04-22 11:42:22 526 [TestNG-PoolService-1] TutorialNinjaLogin - Valid Login Test Succesfull
+[INFO ] 2026-04-22 11:42:27 885 [TestNG-PoolService-1] TutorialNinjaLogin - Valid Search Test Succesfull
+[INFO ] 2026-04-22 11:42:28 557 [TestNG-PoolService-3] TutorialNinjaLogin - Valid Search Test Succesfull
+[INFO ] 2026-04-22 11:42:28 805 [TestNG-PoolService-2] TutorialNinjaLogin - Valid Search Test Succesfull
+[INFO ] 2026-04-22 11:46:55 659 [TestNG-PoolService-1] TutorialNinjaLogin - Invalid Login Test Succesfull
+[INFO ] 2026-04-22 11:47:00 198 [TestNG-PoolService-1] TutorialNinjaLogin - Invalid Search Test Succesfull
+[INFO ] 2026-04-22 11:47:00 640 [TestNG-PoolService-2] TutorialNinjaLogin - Invalid Search Test Succesfull
+[INFO ] 2026-04-22 11:47:01 039 [TestNG-PoolService-3] TutorialNinjaLogin - Invalid Search Test Succesfull
+[INFO ] 2026-04-22 11:47:06 594 [TestNG-PoolService-1] TutorialNinjaLogin - Valid Login Test Succesfull
+[INFO ] 2026-04-22 11:47:10 593 [TestNG-PoolService-1] TutorialNinjaLogin - Valid Search Test Succesfull
+[INFO ] 2026-04-22 11:47:11 303 [TestNG-PoolService-3] TutorialNinjaLogin - Valid Search Test Succesfull
+[INFO ] 2026-04-22 11:47:11 672 [TestNG-PoolService-2] TutorialNinjaLogin - Valid Search Test Succesfull
+[INFO ] 2026-04-22 12:40:09 403 [TestNG-PoolService-1] TutorialNinjaLogin - Invalid Login Test Succesfull
+[ERROR] 2026-04-22 12:40:30 239 [TestNG-PoolService-2] TutorialNinjaLogin - Expected condition failed: waiting for visibility of element found by By.xpath: //*[@id="contet"]/p[2], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id="contet"]/p[2]"}.
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.102, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\VETRIV~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52562}, goog:processID: 12884, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52562/devtoo..., se:cdpVersion: 147.0.7727.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8a5c202eb57a3bf615fedbb426ac44dc
+[ERROR] 2026-04-22 12:40:31 365 [TestNG-PoolService-1] TutorialNinjaLogin - Expected condition failed: waiting for visibility of element found by By.xpath: //*[@id="contet"]/p[2], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id="contet"]/p[2]"}.
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.102, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\VETRIV~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58357}, goog:processID: 12040, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58357/devtoo..., se:cdpVersion: 147.0.7727.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 76bf63d5cab32ff202917316ffe196dc
+[ERROR] 2026-04-22 12:40:31 775 [TestNG-PoolService-3] TutorialNinjaLogin - Expected condition failed: waiting for visibility of element found by By.xpath: //*[@id="contet"]/p[2], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id="contet"]/p[2]"}.
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.102, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\VETRIV~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60194}, goog:processID: 18036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60194/devtoo..., se:cdpVersion: 147.0.7727.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d62113ef9fe88cd97a86f3476e722675
+[INFO ] 2026-04-22 12:40:37 937 [TestNG-PoolService-1] TutorialNinjaLogin - Valid Login Test Succesfull
+[INFO ] 2026-04-22 12:40:42 793 [TestNG-PoolService-2] TutorialNinjaLogin - Valid Search Test Succesfull
+[INFO ] 2026-04-22 12:40:43 545 [TestNG-PoolService-1] TutorialNinjaLogin - Valid Search Test Succesfull
+[INFO ] 2026-04-22 12:40:43 817 [TestNG-PoolService-3] TutorialNinjaLogin - Valid Search Test Succesfull
+[INFO ] 2026-04-22 12:46:56 962 [TestNG-PoolService-1] TutorialNinjaLogin - Invalid Login Test Succesfull
+[INFO ] 2026-04-22 12:47:01 362 [TestNG-PoolService-3] TutorialNinjaLogin - Invalid Search Test Succesfull
+[INFO ] 2026-04-22 12:47:02 533 [TestNG-PoolService-2] TutorialNinjaLogin - Invalid Search Test Succesfull
+[INFO ] 2026-04-22 12:47:02 639 [TestNG-PoolService-1] TutorialNinjaLogin - Invalid Search Test Succesfull
+[INFO ] 2026-04-22 12:47:08 865 [TestNG-PoolService-1] TutorialNinjaLogin - Valid Login Test Succesfull
+[INFO ] 2026-04-22 12:47:13 880 [TestNG-PoolService-3] TutorialNinjaLogin - Valid Search Test Succesfull
+[INFO ] 2026-04-22 12:47:14 211 [TestNG-PoolService-2] TutorialNinjaLogin - Valid Search Test Succesfull
+[INFO ] 2026-04-22 12:47:15 868 [TestNG-PoolService-1] TutorialNinjaLogin - Valid Search Test Succesfull
+[INFO ] 2026-04-22 14:08:28 181 [TestNG-PoolService-2] DemoBlazeLoginTestUsingExcelTestData - Message : Wrong password.
+[INFO ] 2026-04-22 14:08:29 050 [TestNG-PoolService-1] DemoBlazeLoginTestUsingExcelTestData - Message : Wrong password.
+[INFO ] 2026-04-22 14:08:29 212 [TestNG-PoolService-3] DemoBlazeLoginTestUsingExcelTestData - Message : Wrong password.
+[INFO ] 2026-04-22 14:08:36 347 [TestNG-PoolService-1] DemoBlazeLoginTestUsingExcelTestData - Login succesfull
+[INFO ] 2026-04-22 14:08:37 018 [TestNG-PoolService-2] DemoBlazeLoginTestUsingExcelTestData - Login succesfull
+[INFO ] 2026-04-22 14:08:38 284 [TestNG-PoolService-3] DemoBlazeLoginTestUsingExcelTestData - Login succesfull
+[INFO ] 2026-04-22 14:09:05 374 [TestNG-PoolService-2] TutorialNinjaLogin - Invalid Search Test Succesfull
+[INFO ] 2026-04-22 14:09:05 982 [TestNG-PoolService-1] TutorialNinjaLogin - Invalid Search Test Succesfull
+[INFO ] 2026-04-22 14:09:06 194 [TestNG-PoolService-3] TutorialNinjaLogin - Invalid Search Test Succesfull
+[INFO ] 2026-04-22 14:09:10 652 [TestNG-PoolService-2] TutorialNinjaLogin - Empty data exists in excel
+[INFO ] 2026-04-22 14:09:16 269 [TestNG-PoolService-1] TutorialNinjaLogin - Valid Login Test Succesfull
+[INFO ] 2026-04-22 14:09:22 250 [TestNG-PoolService-3] TutorialNinjaLogin - Valid Search Test Succesfull
+[INFO ] 2026-04-22 14:09:22 617 [TestNG-PoolService-2] TutorialNinjaLogin - Valid Search Test Succesfull
+[INFO ] 2026-04-22 14:09:23 070 [TestNG-PoolService-1] TutorialNinjaLogin - Valid Search Test Succesfull
+[INFO ] 2026-04-22 14:12:01 171 [TestNG-PoolService-1] TutorialNinjaLogin - Empty data exists in excel
+[INFO ] 2026-04-22 14:15:38 925 [TestNG-PoolService-1] TutorialNinjaLogin - Empty data exists in excel
+[INFO ] 2026-04-22 14:20:51 827 [TestNG-PoolService-1] TutorialNinjaLogin - Empty data exists in excel
+[INFO ] 2026-04-22 14:20:59 086 [TestNG-PoolService-1] TutorialNinjaLogin - Invalid Login Test Succesfull
+[INFO ] 2026-04-22 14:22:41 998 [TestNG-PoolService-1] TutorialNinjaLogin - Empty data exists in excel
