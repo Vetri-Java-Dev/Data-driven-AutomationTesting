@@ -22,6 +22,7 @@ import org.testng.annotations.*;
 
 import jdk.internal.org.jline.utils.Log;
 
+@Listeners(ListenerForTutorialNinja.class)
 public class TutorialNinjaLogin {
 
     private static final ThreadLocal<WebDriver> driver = new ThreadLocal<>();
@@ -143,6 +144,10 @@ public class TutorialNinjaLogin {
     @BeforeMethod(alwaysRun = true)
     public void setup() {
         driver.set(new ChromeDriver());
+        
+        //setting driver for listener class
+        ListenerForTutorialNinja.driver=driver.get();
+        
         driver.get().manage().window().setSize(new Dimension(1920, 1080));
         driver.get().get("https://tutorialsninja.com/demo/");
     }

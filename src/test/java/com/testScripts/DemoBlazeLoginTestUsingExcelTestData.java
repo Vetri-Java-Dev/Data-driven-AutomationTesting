@@ -12,6 +12,7 @@ import org.testng.Assert;
 import org.testng.annotations.*;
 
 public class DemoBlazeLoginTestUsingExcelTestData {
+	
     private static final ThreadLocal<WebDriver> driver = new ThreadLocal<>();
 
     //Logger

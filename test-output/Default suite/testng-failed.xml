@@ -3,14 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="task1.TutorialNinjaLogin">
+      <class name="practice.NewTest">
         <methods>
-          <include name="teardown"/>
-          <include name="setup"/>
-          <include name="validLoginTest" invocation-numbers="1"/>
-          <include name="invalidLoginTest" invocation-numbers="0"/>
+          <include name="searchIphone"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
         </methods>
-      </class> <!-- task1.TutorialNinjaLogin -->
+      </class> <!-- practice.NewTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

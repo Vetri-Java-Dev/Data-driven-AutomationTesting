@@ -1,81 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="2" total="4" passed="1" failed="0" skipped="1">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-04-22T14:20:46 IST" name="Failed suite [Failed suite [Default suite]]" finished-at="2026-04-22T14:20:59 IST" duration-ms="12971">
+  <suite started-at="2026-04-27T21:45:01 IST" name="Default suite" finished-at="2026-04-27T21:45:07 IST" duration-ms="6148">
     <groups>
     </groups>
-    <test started-at="2026-04-22T14:20:46 IST" name="Default test(failed)(failed)" finished-at="2026-04-22T14:20:59 IST" duration-ms="12971">
-      <class name="task1.TutorialNinjaLogin">
-        <test-method is-config="true" signature="setup()[pri:0, instance:task1.TutorialNinjaLogin@7d898981]" started-at="2026-04-22T14:20:47 IST" name="setup" finished-at="2026-04-22T14:20:51 IST" duration-ms="4264" status="PASS">
+    <test started-at="2026-04-27T21:45:01 IST" name="Default test" finished-at="2026-04-27T21:45:07 IST" duration-ms="6148">
+      <class name="practice.NewTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:practice.NewTest@7c729a55]" started-at="2026-04-27T21:45:01 IST" name="setUp" finished-at="2026-04-27T21:45:06 IST" duration-ms="4362" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="validLoginTest(java.lang.String,java.lang.String)[pri:0, instance:task1.TutorialNinjaLogin@7d898981]" started-at="2026-04-22T14:20:51 IST" name="validLoginTest" data-provider="testDataForValidLogin" finished-at="2026-04-22T14:20:51 IST" duration-ms="48" status="SKIP">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[]]>
-              </value>
-            </param>
-          </params>
-          <exception class="org.testng.SkipException">
-            <message>
-              <![CDATA[Skipping test due to empty Excel data]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.testng.SkipException: Skipping test due to empty Excel data
-at task1.TutorialNinjaLogin.validLoginTest(TutorialNinjaLogin.java:37)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:81)
-at org.testng.internal.thread.Async$AsyncTask.run(Async.java:34)
-at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1095)
-at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:619)
-at java.base/java.lang.Thread.run(Thread.java:1447)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.testng.SkipException -->
+        </test-method> <!-- setUp -->
+        <test-method signature="searchIphone()[pri:0, instance:practice.NewTest@7c729a55]" started-at="2026-04-27T21:45:06 IST" name="searchIphone" finished-at="2026-04-27T21:45:07 IST" duration-ms="1526" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- validLoginTest -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:task1.TutorialNinjaLogin@7d898981]" started-at="2026-04-22T14:20:51 IST" name="teardown" finished-at="2026-04-22T14:20:52 IST" duration-ms="317" status="PASS">
+        </test-method> <!-- searchIphone -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:practice.NewTest@7c729a55]" started-at="2026-04-27T21:45:07 IST" name="tearDown" finished-at="2026-04-27T21:45:07 IST" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- teardown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:task1.TutorialNinjaLogin@7d898981]" started-at="2026-04-22T14:20:52 IST" name="setup" finished-at="2026-04-22T14:20:55 IST" duration-ms="3422" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="invalidLoginTest(java.lang.String,java.lang.String)[pri:0, instance:task1.TutorialNinjaLogin@7d898981]" started-at="2026-04-22T14:20:55 IST" name="invalidLoginTest" data-provider="testDataForInvalidLogin" finished-at="2026-04-22T14:20:59 IST" duration-ms="3427" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[vetri@gmail.com]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[x1y2z5]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- invalidLoginTest -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:task1.TutorialNinjaLogin@7d898981]" started-at="2026-04-22T14:20:59 IST" name="teardown" finished-at="2026-04-22T14:20:59 IST" duration-ms="309" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- teardown -->
-      </class> <!-- task1.TutorialNinjaLogin -->
-    </test> <!-- Default test(failed)(failed) -->
-  </suite> <!-- Failed suite [Failed suite [Default suite]] -->
+        </test-method> <!-- tearDown -->
+      </class> <!-- practice.NewTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>

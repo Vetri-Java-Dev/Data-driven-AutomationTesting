@@ -91,3 +91,28 @@ Session ID: d62113ef9fe88cd97a86f3476e722675
 [INFO ] 2026-04-22 14:20:51 827 [TestNG-PoolService-1] TutorialNinjaLogin - Empty data exists in excel
 [INFO ] 2026-04-22 14:20:59 086 [TestNG-PoolService-1] TutorialNinjaLogin - Invalid Login Test Succesfull
 [INFO ] 2026-04-22 14:22:41 998 [TestNG-PoolService-1] TutorialNinjaLogin - Empty data exists in excel
+[INFO ] 2026-04-24 15:51:19 479 [TestNG-PoolService-3] TutorialNinjaLogin - Invalid Search Test Succesfull
+[INFO ] 2026-04-24 15:51:19 854 [TestNG-PoolService-1] TutorialNinjaLogin - Invalid Search Test Succesfull
+[INFO ] 2026-04-24 15:51:19 902 [TestNG-PoolService-2] TutorialNinjaLogin - Invalid Search Test Succesfull
+[INFO ] 2026-04-24 15:51:23 823 [TestNG-PoolService-2] TutorialNinjaLogin - Empty data exists in excel
+[INFO ] 2026-04-24 15:51:26 057 [TestNG-PoolService-1] TutorialNinjaLogin - Valid Login Test Succesfull
+[INFO ] 2026-04-24 15:51:30 421 [TestNG-PoolService-1] TutorialNinjaLogin - Valid Search Test Succesfull
+[INFO ] 2026-04-24 15:51:30 542 [TestNG-PoolService-2] TutorialNinjaLogin - Valid Search Test Succesfull
+[INFO ] 2026-04-24 15:51:31 680 [TestNG-PoolService-3] TutorialNinjaLogin - Valid Search Test Succesfull
+[INFO ] 2026-04-24 15:52:46 714 [TestNG-PoolService-1] TutorialNinjaLogin - Invalid Login Test Succesfull
+[INFO ] 2026-04-24 15:52:51 574 [TestNG-PoolService-3] TutorialNinjaLogin - Invalid Search Test Succesfull
+[INFO ] 2026-04-24 15:52:51 933 [TestNG-PoolService-1] TutorialNinjaLogin - Invalid Search Test Succesfull
+[INFO ] 2026-04-24 15:52:52 310 [TestNG-PoolService-2] TutorialNinjaLogin - Invalid Search Test Succesfull
+[INFO ] 2026-04-24 15:52:55 802 [TestNG-PoolService-2] TutorialNinjaLogin - Empty data exists in excel
+[INFO ] 2026-04-24 15:52:58 031 [TestNG-PoolService-1] TutorialNinjaLogin - Valid Login Test Succesfull
+[INFO ] 2026-04-24 15:53:02 105 [TestNG-PoolService-3] TutorialNinjaLogin - no such element: Unable to locate element: {"method":"css selector","selector":"*[name='search']"}
+  (Session info: chrome=147.0.7727.103)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [476839bcbd53f2fbdf67b006dfd2b0cb, findElement {value=search, using=name}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.103, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\VETRIV~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63496}, goog:processID: 3796, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63496/devtoo..., se:cdpVersion: 147.0.7727.103, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 476839bcbd53f2fbdf67b006dfd2b0cb
+[INFO ] 2026-04-24 15:53:02 143 [TestNG-PoolService-1] TutorialNinjaLogin - Valid Search Test Succesfull
+[INFO ] 2026-04-24 15:53:02 769 [TestNG-PoolService-2] TutorialNinjaLogin - Valid Search Test Succesfull
